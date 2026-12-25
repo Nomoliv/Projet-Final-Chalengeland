@@ -224,7 +224,7 @@ async function recommencerAventure() {
 
     alert("Tu as perdu toutes tes vies ! Tu recommences l'aventure depuis l'étape 1.");
 
-    window.location.href = "etape1.html";
+    window.location.href = "étape1.html";
 }
 
 function commencerChronometre() {
@@ -280,7 +280,7 @@ function commencerChronometre() {
 async function commencerEtape() {
     if (!partieId) {
         alert("Aucune partie en cours. Recommence depuis l'étape 1.");
-        window.location.href = "etape1.html";
+        window.location.href = "étape1.html";
         return;
     }
 
