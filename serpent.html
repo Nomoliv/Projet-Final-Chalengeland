@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CHALENGELAND - Étape 3</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <h1>CHALENGELAND</h1>
+    <h2>Le Serpent vs son Double</h2>
+
+    <div id="jeu">
+        <p>❤️ Vies : <span id="vies">3</span></p>
+        <p>⭐ Score : <span id="score">0</span></p>
+        <p>⏰ Temps : <span id="temps">03:00</span></p>
+
+        <canvas id="plateau" width="500" height="500"></canvas>
+
+        <button id="commencer">Commencer</button>
+    </div>
+
+    <div id="ecranVictoire" hidden>
+        <h1>🏆 CHALENGELAND TERMINÉ ! 🏆</h1>
+
+        <h2>Tu as découvert le Coffre Mythique !</h2>
+
+        <p>Félicitations, aventurier !</p>
+
+        <p>⭐ Score final : <span id="scoreFinal">0</span></p>
+
+        <button id="rejouer">Rejouer</button>
+    </div>
+
+    <script src="js/serpent.js"></script>
+</body>
+</html>

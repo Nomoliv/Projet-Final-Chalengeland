@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CHALENGELAND - Étape 1</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <h1>CHALENGELAND</h1>
+    <h2>Le Gardien des Énigmes</h2>
+
+    <main>
+        <p>Bienvenue dans la première étape de ton aventure !</p>
+
+        <div id="statistique">
+            <p>❤️ vies : <span id="vies">3</span></p>
+            <p>⭐ Score : <span id="score">0</span></p>
+        </div>
+
+        <div id="chronometre">
+            <p>⏰ Temps : <span id="temps">03:00</span></p>
+        </div>
+
+        <button type="button" id="commencer">Commencer l'étape</button>
+
+        <section id="jeu">
+            <h3>Le Gardien des Énigmes</h3>
+
+            <p id="numero-question">Question 1 sur 5</p>
+
+            <p id="type-question"></p>
+
+            <h3 id="question">Le défi apparaîtra ici.</h3>
+
+            <div id="choix-reponses">
+                <button type="button" class="choix"></button>
+                <button type="button" class="choix"></button>
+                <button type="button" class="choix"></button>
+                <button type="button" class="choix"></button>
+            </div>
+
+            <button type="button" id="valider">Valider ma réponse</button>
+
+            <p id="resultat"></p>
+
+            <button type="button" id="suivant" hidden>
+                Question suivante
+            </button>
+
+            <button id="passerEtape2" hidden>
+                Passer à l'étape 2
+            </button>
+        </section>
+    </main>
+
+    <script src="js/etape1.js"></script>
+</body>
+</html>
